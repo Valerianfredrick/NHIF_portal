@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "500112231890",
+    "project_id": "afya-connect-a1d8e",
+    "storage_bucket": "afya-connect-a1d8e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500112231890:android:4cae99846a26760671cc0b",
+        "android_client_info": {
+          "package_name": "com.example.afya_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBX0kwEOTRezucr1L8ePBr8XEXVY3YUFQ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500112231890:android:d347f5117f77ea0f71cc0b",
+        "android_client_info": {
+          "package_name": "com.example.nhif_face_id"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBX0kwEOTRezucr1L8ePBr8XEXVY3YUFQ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
